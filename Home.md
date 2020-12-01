@@ -1,7 +1,7 @@
 Welcome to the Gim-s-Oven wiki!
  
 
-Sequence diagram : https://drive.google.com/file/d/1BhPunhhJbzsP7gKpeDC2RZuAL3rAlsyJ/view?usp=sharing****
+Sequence diagram : https://drive.google.com/file/d/1BhPunhhJbzsP7gKpeDC2RZuAL3rAlsyJ/view?usp=sharing
 
 Class diagram : https://drive.google.com/file/d/1Ovj1wAqTd6f9_n8TwNYwCLDS2wvxzbb3/view?usp=sharing
 
